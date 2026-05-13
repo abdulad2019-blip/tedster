@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data/cache
+data/
+
+# Optional: if you only want the zip in GitHub, uncomment these:
+# *.pt
+# SwRD_BrainTumor_Multiclass.ipynb
+Lighte_ai_backup.zip
